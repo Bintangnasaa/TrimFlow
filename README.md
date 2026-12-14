@@ -1,33 +1,24 @@
-Trimflow
+# Trimflow
 
-Trimflow adalah platform digital yang dirancang untuk menyederhanakan serta mempercepat alur kerja dengan memangkas berbagai tahapan yang tidak perlu, di mana penerapannya menyesuaikan kebutuhan industri—mulai dari mengotomatiskan tugas rutin antaraplikasi tanpa coding, memotong bagian video yang tidak terpakai secara otomatis dalam proses penyuntingan media, hingga mengelola jadwal pemesanan dan antrean pelanggan pada bisnis barbershop atau salon agar operasional harian jauh lebih ringkas dan efisien.
+**Trimflow** adalah aplikasi sistem manajemen barbershop berbasis Java (*Object-Oriented Programming*) yang dirancang untuk menyederhanakan serta mempercepat alur kerja operasional pangkas rambut, mulai dari pencatatan layanan potong rambut, pengelolaan produk tambahan, hingga transaksi pelanggan dan pencetakan nota secara ringkas dan efisien.
 
-✨ Fitur Utama
+## Fitur Utama
 
-Efisiensi Alur Kerja: Memangkas proses manual yang berulang menjadi lebih ringkas dan otomatis.
+* **Manajemen Layanan Barbershop:** Mengelola berbagai pilihan layanan (seperti potong rambut dan perawatan) lengkap dengan rincian harga.
+* **Katalog Produk Tambahan:** Mendukung penambahan item produk perawatan rambut ke dalam transaksi pelanggan.
+* **Proses Transaksi Terintegrasi:** Menghitung total biaya layanan dan produk secara otomatis dalam satu alur transaksi.
+* **Cetak Nota Otomatis:** Menghasilkan rincian struk pembayaran yang rapi setelah transaksi selesai diproses.
 
-Fleksibel & Adaptif: Dapat disesuaikan untuk berbagai kebutuhan operasional (produktivitas, media/video, maupun manajemen layanan pelanggan).
+## Struktur Proyek
 
-Ramah Pengguna: Antarmuka intuitif yang memudahkan pengelolaan tanpa memerlukan konfigurasi teknis yang rumit.
+* `Main.java` — Titik masuk utama program dan antarmuka interaksi pengguna (*console*).
+* `Layanan.java` & `PotongRambut.java` — Representasi kelas dasar dan turunan untuk layanan barbershop.
+* `Produk.java` — Pengelolaan data produk tambahan yang dijual di barbershop.
+* `TransaksiBarber.java` — Logika inti pemrosesan transaksi, penambahan produk, penyelesaian pembayaran, dan pencetakan nota.
 
-🚀 Cara Penggunaan / Instalasi
+## Cara Menjalankan
 
-Clone repositori ini ke komputer lokal Anda:
-
-git clone https://github.com/username/trimflow.git
-
-
-Masuk ke direktori proyek:
-
-cd trimflow
-
-
-Jalankan aplikasi sesuai dengan lingkungan pengembangan Anda.
-
-🤝 Kontribusi
-
-Kontribusi sangat terbuka! Jika Anda memiliki saran pengembangan atau menemukan bug, silakan buat Issue baru atau kirimkan Pull Request.
-
-📄 Lisensi
-
-Proyek ini dilisensikan di bawah lisensi MIT.
+1. **Clone repositori ini:**
+   ```bash
+   git clone [https://github.com/username/trimflow.git](https://github.com/username/trimflow.git)
+   cd trimflow
