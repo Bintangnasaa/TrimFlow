@@ -29,6 +29,8 @@ Proyek ini dikembangkan untuk memenuhi tugas mata kuliah **Pemrograman Berorient
 | **Design Pattern** | **Singleton** (`BarbershopSystem`) & **Factory** (`LayananFactory`) |
 
 ---
+## Link Penjelasan Projek 
+https://www.youtube.com/watch?v=yV-acFR9Gys&feature=youtu.be
 
 ## Cara Menjalankan Program
 
@@ -36,3 +38,6 @@ Proyek ini dikembangkan untuk memenuhi tugas mata kuliah **Pemrograman Berorient
    ```bash
    git clone [https://github.com/username-kamu/trimflow.git](https://github.com/username-kamu/trimflow.git)
    cd trimflow
+
+
+   
